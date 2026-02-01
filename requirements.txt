@@ -1,0 +1,8 @@
+openai
+duckduckgo-search
+python-dotenv
+requests
+agno
+groq
+ddgs
+
